@@ -20,6 +20,7 @@ Simply replace `.ninja` with `.lol` in the web address.
 
 - `ogame.lol` is a **mirror** of the main site — it is not region-specific
 - If `.lol` also doesn't work for you, try again later — both domains share the same infrastructure
+- Your bot **may still be running** even if you can't access it through the tunneling. However, in more serious cases, both the bot and the tunneling may have gone down
 
 ---
 
