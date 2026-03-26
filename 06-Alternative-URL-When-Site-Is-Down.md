@@ -24,6 +24,22 @@ Simply replace `.ninja` with `.lol` in the web address.
 
 ---
 
+## Self-Hosted (Local License) Users
+
+If you run a local/self-hosted bot, you can try accessing it directly through your local machine address:
+
+```
+http://127.0.0.1:8080/
+```
+
+This bypasses the tunneling entirely and connects directly to your bot.
+
+## Cloud Users
+
+If you use a cloud license, there is no local address to access. You will need to **wait** for the service to be restored, or **contact support** if the downtime extends for too long.
+
+---
+
 ## Related Tutorials
 
 - [Fixing Bad Credentials](03-Fixing-Bad-Credentials) — If you can access the site but can't log in
