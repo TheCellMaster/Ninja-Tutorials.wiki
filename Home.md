@@ -9,3 +9,4 @@ Welcome to the Ninja Bot tutorials wiki!
 3. [Fixing Bad Credentials](03-Fixing-Bad-Credentials) - Troubleshooting "Bad Credentials" issues
 4. [Local SOCKS5 Proxy Setup](04-Local-SOCKS5-Proxy-Setup) - Workaround for proxy authentication errors
 5. [Proxy Setup Guide](05-Proxy-Setup-Guide) - How to buy, validate, and configure proxies
+6. [Alternative URL When Site Is Down](06-Alternative-URL-When-Site-Is-Down) - Use ogame.lol when ogame.ninja is unavailable
