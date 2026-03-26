@@ -1,6 +1,7 @@
 # Ninja Bot Tutorials
 
-Community-maintained tutorials for OGame Ninja Bot.
+**Disclaimer:** This is not an official wiki. It was created with the goal of helping the community with common questions and issues. 
+The information here is based on personal experience and community knowledge.
 
 ---
 
