@@ -7,3 +7,4 @@ Welcome to the Ninja Bot tutorials wiki!
 1. [New Bot Account Creation](01-New-Bot-Account-Creation) - Fingerprint guidelines for creating accounts
 2. [Bearer Token Login Fix](02-Bearer-Token-Login-Fix) - How to use a Bearer Token when login fails
 3. [Fixing Bad Credentials](03-Fixing-Bad-Credentials) - Troubleshooting "Bad Credentials" issues
+4. [Local SOCKS5 Proxy Setup](04-Local-SOCKS5-Proxy-Setup) - Workaround for proxy authentication errors
