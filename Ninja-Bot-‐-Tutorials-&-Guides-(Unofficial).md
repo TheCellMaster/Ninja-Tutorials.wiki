@@ -1,3 +1,5 @@
+# Ninja Bot ‐ Tutorials & Guides (Unofficial)
+
 **Disclaimer:** This is not an official wiki. It was created with the goal of helping the community with common questions and issues. The information here is based on my personal experience and community knowledge.
 
 ---
