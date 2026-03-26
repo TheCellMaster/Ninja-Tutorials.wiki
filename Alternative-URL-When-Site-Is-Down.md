@@ -42,5 +42,5 @@ If you use a cloud license, there is no local address to access. You will need t
 
 ## Related Tutorials
 
-- [Fixing Bad Credentials](03-Fixing-Bad-Credentials) — If you can access the site but can't log in
-- [Local SOCKS5 Proxy Setup](04-Local-SOCKS5-Proxy-Setup) — If you're having proxy issues
+- [Fixing Bad Credentials](Fixing-Bad-Credentials) — If you can access the site but can't log in
+- [Local SOCKS5 Proxy Setup](Local-SOCKS5-Proxy-Setup) — If you're having proxy issues

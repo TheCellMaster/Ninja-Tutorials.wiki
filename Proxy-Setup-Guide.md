@@ -71,5 +71,5 @@ Check the provider documentation to:
 
 ## Related Tutorials
 
-- [Local SOCKS5 Proxy Setup](04-Local-SOCKS5-Proxy-Setup) — Free alternative using your own local IP
-- [Fixing Bad Credentials](03-Fixing-Bad-Credentials) — General troubleshooting for login issues
+- [Local SOCKS5 Proxy Setup](Local-SOCKS5-Proxy-Setup) — Free alternative using your own local IP
+- [Fixing Bad Credentials](Fixing-Bad-Credentials) — General troubleshooting for login issues

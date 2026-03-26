@@ -14,22 +14,22 @@ Download from: [https://www.ogame.ninja/socks5](https://www.ogame.ninja/socks5)
 Open a terminal and run the executable with your desired credentials:
 
 ```
-C:\Users\YOUR_USER\Downloads\socks5.windows.amd64.exe --host 0.0.0.0 --port 23456 --username CellMaster --password CellPass
+C:\Users\YOUR_USER\Downloads\socks5.windows.amd64.exe --host 0.0.0.0 --port 23456 --username MyUser --password MyPass
 ```
 
-> **Note:** Username and password are required. Set them to whatever you prefer.
+> **Note:** Username and password are required. Replace `MyUser` and `MyPass` with any credentials you choose.
 
 ## 3. Configure It in Your Ninja Account
 
-In your bot's proxy settings, enter the following:
+In your bot's proxy settings, enter the following (using the same credentials from step 2):
 
 | Field    | Value                          |
 |----------|--------------------------------|
 | Type     | `SOCKS5`                       |
 | Host     | Your own local IP (e.g. `192.168.1.100`) |
 | Port     | `23456`                        |
-| Username | `CellMaster`                   |
-| Password | `CellPass`                     |
+| Username | *(same username from step 2)*  |
+| Password | *(same password from step 2)*  |
 
 > **Important:** Replace the Host with **your actual local IP address**, not `localhost` or `127.0.0.1`.
 

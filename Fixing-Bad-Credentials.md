@@ -14,7 +14,7 @@ Make sure the password is correct and has not been changed or expired.
 
 Ensure your browser fingerprint is not outdated (for example, using an old Chrome version like 110).
 
-Refer to the [New Bot Account Creation](01-New-Bot-Account-Creation) tutorial for recommended fingerprint settings.
+Refer to the [New Bot Account Creation](New-Bot-Account-Creation) tutorial for recommended fingerprint settings.
 
 ### 3. Verify Your IP Reputation
 
@@ -32,4 +32,4 @@ Generate and use a **fresh fingerprint** to avoid conflicts with previously bloc
 
 If all previous steps fail, authenticate using the Bearer Token method.
 
-See the full guide: [How to Use a Bearer Token When Login Fails](02-Bearer-Token-Login-Fix)
+See the full guide: [How to Use a Bearer Token When Login Fails](Bearer-Token-Login-Fix)
