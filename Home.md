@@ -11,3 +11,4 @@ Welcome to the Ninja Bot tutorials wiki!
 5. [Proxy Setup Guide](05-Proxy-Setup-Guide) - How to buy, validate, and configure proxies
 6. [Alternative URL When Site Is Down](06-Alternative-URL-When-Site-Is-Down) - Use ogame.lol when ogame.ninja is unavailable
 7. [UptimeRobot Monitoring](07-UptimeRobot-Monitoring) - Monitor your bot endpoint with Discord notifications
+8. [Enable Game Images](08-Enable-Game-Images) - Display OGame item images in the bot interface
