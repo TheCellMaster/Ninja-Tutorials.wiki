@@ -31,7 +31,12 @@ https://gf3.geo.gfsrv.net/cdn53/7a9861be0c38bf7de05a57c56d73cf.jpg
 ### 3. Save and Refresh
 
 1. Click **Save**
-2. Go to the **Brain** module page
-3. Press `F5` to refresh
+2. Press `F5` to refresh the page
 
-All items should now display their game images.
+Images will now appear on the following pages:
+
+- **Brain**
+- **Conqueror**
+- **Empire** (`empire/{celestial}`)
+- **Flights**
+- **Expeditions**
